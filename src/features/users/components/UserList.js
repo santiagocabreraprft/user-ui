@@ -1,6 +1,7 @@
 import React, { useState, useEffect, use } from "react";
 import userService from "../services/userService";
 import UserForm from "./UserForm";
+import "./UserList.css";
 
 function UserList() {
   const [users, setUsers] = useState([]);
@@ -90,17 +91,7 @@ function UserList() {
         }}
       >
         <h2>User List</h2>
-        <button
-          onClick={handleCreateUser}
-          style={{
-            padding: "10px 20px",
-            backgroundColor: "#4CAF50",
-            color: "white",
-            border: "none",
-            borderRadius: "4px",
-            cursor: "pointer",
-          }}
-        >
+        <button type="button" className="create-user-button" onClick={handleCreateUser}>
           + Create User
         </button>
       </div>
